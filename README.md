@@ -54,7 +54,7 @@ I maintain [AI-Dev-Workflow](https://github.com/AaronPG095/AI-Dev-Workflow), a d
 **Latest stable release:** [FluentTimer v0.3.0](https://github.com/AaronPG095/FluentTimer/releases/tag/v0.3.0) · 21 Oct 2026
 
 **Recent pull requests:**
-- [AI-Dev-Workflow: Architecture Blueprints For Multi-PR Initiatives](https://github.com/AaronPG095/AI-Dev-Workflow/pull/45) · 19 Nov 2026
+- [AI-Dev-Workflow: Fix ListFilesRel Junction EISDIR](https://github.com/AaronPG095/AI-Dev-Workflow/pull/52) · 23 Nov 2026
 - [TokenHUD: Sync ADW 40 To 44](https://github.com/AaronPG095/TokenHUD/pull/10) · 19 Nov 2026
 - [FluentTimer: Sync ADW 40 To 44](https://github.com/AaronPG095/FluentTimer/pull/13) · 19 Nov 2026
 
