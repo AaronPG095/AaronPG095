@@ -54,9 +54,9 @@ I maintain [AI-Dev-Workflow](https://github.com/AaronPG095/AI-Dev-Workflow), a d
 **Latest stable release:** [FluentTimer v0.3.0](https://github.com/AaronPG095/FluentTimer/releases/tag/v0.3.0) · 21 Oct 2026
 
 **Recent pull requests:**
-- [AI-Dev-Workflow: Fix ListFilesRel Junction EISDIR](https://github.com/AaronPG095/AI-Dev-Workflow/pull/52) · 23 Nov 2026
-- [TokenHUD: Sync ADW 40 To 44](https://github.com/AaronPG095/TokenHUD/pull/10) · 19 Nov 2026
-- [FluentTimer: Sync ADW 40 To 44](https://github.com/AaronPG095/FluentTimer/pull/13) · 19 Nov 2026
+- [AI-Dev-Workflow: Ship ADW Launcher With Vendored Workflow](https://github.com/AaronPG095/AI-Dev-Workflow/pull/68) · 30 Nov 2026
+- [TokenHUD: Docs: redact private Notion URLs from plans](https://github.com/AaronPG095/TokenHUD/pull/21) · 27 Nov 2026
+- [kollektiv-spinnen-website: Restrict admin\_emails RLS & remove hardcoded super-admin email](https://github.com/AaronPG095/kollektiv-spinnen-website/pull/20) · 27 Nov 2026
 
 <sub>Statistics combine public and private activity visible to the refresh account. Lifetime commit and PR totals use GitHub search; repository and release counts cover owned repositories; monthly bars, streaks, and daily averages use the contribution calendar over the last 365 UTC days.</sub>
 <!-- profile-activity:end -->
