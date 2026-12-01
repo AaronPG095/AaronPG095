@@ -119,6 +119,40 @@ class ProfileActivityTests(unittest.TestCase):
             "Agentic Outer-Loop Supervisor",
         )
 
+    def test_excludes_plan_chore_and_sync_adw_prs(self):
+        now = datetime(2026, 11, 24, tzinfo=timezone.utc)
+        prs = [
+            ("AaronPG095/FluentTimer", {
+                "state": "closed",
+                "merged_at": "2026-11-19T17:41:31Z",
+                "updated_at": "2026-11-19T17:41:31Z",
+                "title": "Plan - Chore: Sync ADW 40 To 44",
+                "number": 13,
+            }),
+            ("AaronPG095/TokenHUD", {
+                "state": "closed",
+                "merged_at": "2026-11-18T10:00:00Z",
+                "updated_at": "2026-11-18T10:00:00Z",
+                "title": "Sync ADW 40 To 44",
+                "number": 11,
+            }),
+            ("AaronPG095/AI-Dev-Workflow", {
+                "state": "closed",
+                "merged_at": "2026-11-19T17:45:28Z",
+                "updated_at": "2026-11-19T17:45:28Z",
+                "title": "Plan - Feature: Architecture Blueprints",
+                "number": 45,
+            }),
+        ]
+        output = render_activity(
+            ["AaronPG095/AI-Dev-Workflow", "AaronPG095/FluentTimer", "AaronPG095/TokenHUD"],
+            [],
+            prs,
+            now,
+        )
+        self.assertIn("AI-Dev-Workflow: Architecture Blueprints", output)
+        self.assertNotIn("Sync ADW 40 To 44", output)
+
 
 class DashboardTests(unittest.TestCase):
     def test_contribution_days_parses_calendar_through_today(self):

@@ -14,9 +14,6 @@ I build web applications, native Windows software, and deterministic tooling for
 | **Fluent Studio** | Bilingual studio marketing, product, and documentation site with localized `en`/`de` routing and Supabase integration | `Next.js` · `React` · `TypeScript` · `Supabase` | [Website](https://www.fluent-studio.com/en) |
 | **Kollektiv Spinnen** | Bilingual festival platform with an interactive timetable, event filters, admin tools, and contribution-based ticketing | `React` · `TypeScript` · `Supabase` · `PostgreSQL` | [Repo](https://github.com/AaronPG095/kollektiv-spinnen-website) · [Live](https://kollektiv-spinnen-timetable.vercel.app) |
 
-<details>
-<summary>Interface previews — FluentOverlay &amp; TokenHUD</summary>
-
 <table>
   <tr>
     <td valign="top" width="66%">
@@ -30,7 +27,14 @@ I build web applications, native Windows software, and deterministic tooling for
   </tr>
 </table>
 
-</details>
+## AI tooling & infrastructure
+
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| **Context-Gatekeeper-MCP** | Local-first MCP server & CLI proxy that compresses verbose tool outputs into SQLite FTS5 and provides AST symbol navigation | `TypeScript` · `SQLite` · `MCP` | [Repo](https://github.com/AaronPG095/Context-Gatekeeper-MCP) |
+| **mcp-audit** | Fast, read-only, zero-dependency MCP security and permission auditor CLI | `TypeScript` · `MCP` · `CLI` | [Repo](https://github.com/AaronPG095/mcp-audit) |
+| **Local-LLM-Router-Proxy** | Standalone, local-first smart model router and semantic cache proxy | `Go` · `LLM` | [Repo](https://github.com/AaronPG095/Local-LLM-Router-Proxy) |
+| **Durable-Workflow-Engine** | PostgreSQL-backed durable distributed task queue and checkpointed workflow engine | `Go` · `PostgreSQL` | [Repo](https://github.com/AaronPG095/Durable-Workflow-Engine) |
 
 ## Development workflow
 
@@ -43,7 +47,7 @@ I maintain [AI-Dev-Workflow](https://github.com/AaronPG095/AI-Dev-Workflow), a d
 
 ## Core stack & tooling
 
-- **Application stack:** TypeScript, React, Next.js, C#, .NET 10, WinUI 3, WPF, Node.js, Supabase, PostgreSQL, SQLite
+- **Application stack:** TypeScript, Go, React, Next.js, C#, .NET 10, WinUI 3, WPF, Node.js, Supabase, PostgreSQL, SQLite
 - **Verification & workflow:** Vitest, automated testing, Docker, MCP, GitHub Actions, multi-agent CI harnesses
 
 ## Development activity

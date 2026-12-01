@@ -18,9 +18,13 @@ START = "<!-- profile-activity:start -->"
 END = "<!-- profile-activity:end -->"
 FEATURED = {
     "AaronPG095/AI-Dev-Workflow",
+    "AaronPG095/Context-Gatekeeper-MCP",
+    "AaronPG095/Durable-Workflow-Engine",
     "AaronPG095/FluentTimer",
+    "AaronPG095/Local-LLM-Router-Proxy",
     "AaronPG095/TokenHUD",
     "AaronPG095/kollektiv-spinnen-website",
+    "AaronPG095/mcp-audit",
     "AaronPG095/my-minimalist-portfolio",
 }
 RELEASE_PROJECT = "AaronPG095/FluentTimer"
@@ -223,7 +227,7 @@ def select_recent_prs(authored_prs, now):
         title = pr.get("title", "")
         if not updated or timestamp(updated) < cutoff:
             continue
-        if re.match(r"(?i)^(sync token-lean pack|chore(?:\([^)]*\))?:|docs: refresh|plan\s*-\s*process:)", title):
+        if re.match(r"(?i)^(sync\s+(?:token-lean\s+pack|adw|ai\s+dev\s+workflow)|chore(?:\([^)]*\))?:|docs:\s*refresh|plan\s*-\s*(?:process|chore):)", title):
             continue
         number = pr.get("number")
         if not isinstance(number, int):
