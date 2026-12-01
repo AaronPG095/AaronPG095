@@ -27,7 +27,7 @@ FEATURED = {
     "AaronPG095/mcp-audit",
     "AaronPG095/my-minimalist-portfolio",
 }
-RELEASE_PROJECT = "AaronPG095/FluentTimer"
+RELEASE_PROJECTS = FEATURED | {"AaronPG095/FluentOverlay-Releases"}
 MAX_PAGES = 20
 PAGE_SIZE = 100
 RECENT_DAYS = 180
@@ -93,8 +93,8 @@ def public_owned_repositories():
             result.append(name)
     if not result:
         raise ValueError("No public repositories returned; refusing to erase profile data")
-    if RELEASE_PROJECT not in result:
-        raise ValueError("Release project is no longer public; check profile visibility")
+    if not (RELEASE_PROJECTS & set(result)):
+        raise ValueError("No featured release project is public; check profile visibility")
     return result
 
 
@@ -227,7 +227,7 @@ def select_recent_prs(authored_prs, now):
         title = pr.get("title", "")
         if not updated or timestamp(updated) < cutoff:
             continue
-        if re.match(r"(?i)^(sync\s+(?:token-lean\s+pack|adw|ai\s+dev\s+workflow)|chore(?:\([^)]*\))?:|docs:\s*refresh|plan\s*-\s*(?:process|chore):)", title):
+        if re.match(r"(?i)^(sync\s+(?:token-lean\s+pack|adw|ai\s+dev\s+workflow)|chore(?:\([^)]*\))?:|docs(?:\([^)]*\))?:|plan\s*-\s*(?:process|chore|docs):)", title):
             continue
         number = pr.get("number")
         if not isinstance(number, int):
@@ -254,10 +254,10 @@ def select_recent_prs(authored_prs, now):
 def render_activity(repositories, releases, authored_prs, now=None, metrics=None, preserve_telemetry=False):
     now = now or datetime.now(timezone.utc)
     stable = [
-        release for repo, release in releases
-        if repo == RELEASE_PROJECT and not release.get("prerelease")
+        (repo, release) for repo, release in releases
+        if repo in RELEASE_PROJECTS and not release.get("prerelease")
     ]
-    stable.sort(key=lambda item: item["published_at"], reverse=True)
+    stable.sort(key=lambda item: item[1]["published_at"], reverse=True)
 
     if metrics is not None or preserve_telemetry:
         lines = [
@@ -270,14 +270,15 @@ def render_activity(repositories, releases, authored_prs, now=None, metrics=None
             f"| **{len(repositories)}** | **{len(releases)}** | **{len(authored_prs)}** |",
         ]
     if stable:
-        release = stable[0]
+        release_repo, release = stable[0]
         tag = release["tag_name"]
         if not re.fullmatch(r"[A-Za-z0-9._-]{1,80}", tag):
             raise ValueError("Unexpected release tag")
         date = timestamp(release["published_at"]).strftime("%d %b %Y")
+        project = release_repo.split("/", 1)[1].removesuffix("-Releases")
         lines += [
             "",
-            f"**Latest stable release:** [FluentTimer {tag}](https://github.com/{RELEASE_PROJECT}/releases/tag/{tag}) · {date}",
+            f"**Latest stable release:** [{project} {tag}](https://github.com/{release_repo}/releases/tag/{tag}) · {date}",
         ]
 
     recent = select_recent_prs(authored_prs, now)

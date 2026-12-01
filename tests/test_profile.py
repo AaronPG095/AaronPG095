@@ -153,6 +153,73 @@ class ProfileActivityTests(unittest.TestCase):
         self.assertIn("AI-Dev-Workflow: Architecture Blueprints", output)
         self.assertNotIn("Sync ADW 40 To 44", output)
 
+    def test_latest_stable_release_picks_newest_across_featured_repos(self):
+        releases = [
+            ("AaronPG095/FluentTimer", {
+                "tag_name": "v0.3.0",
+                "published_at": "2026-10-21T10:00:00Z",
+                "prerelease": False,
+            }),
+            ("AaronPG095/Context-Gatekeeper-MCP", {
+                "tag_name": "v0.5.0",
+                "published_at": "2026-11-27T10:00:00Z",
+                "prerelease": False,
+            }),
+        ]
+        output = render_activity(
+            ["AaronPG095/FluentTimer", "AaronPG095/Context-Gatekeeper-MCP"],
+            releases,
+            [],
+        )
+        self.assertIn("Context-Gatekeeper-MCP v0.5.0", output)
+        self.assertNotIn("FluentTimer v0.3.0", output)
+
+        overlay_only = render_activity(
+            ["AaronPG095/FluentOverlay-Releases"],
+            [("AaronPG095/FluentOverlay-Releases", {
+                "tag_name": "v1.1.0",
+                "published_at": "2026-11-23T10:00:00Z",
+                "prerelease": False,
+            })],
+            [],
+        )
+        self.assertIn("FluentOverlay v1.1.0", overlay_only)
+
+    def test_excludes_docs_prs(self):
+        now = datetime(2026, 12, 1, tzinfo=timezone.utc)
+        prs = [
+            ("AaronPG095/TokenHUD", {
+                "state": "closed",
+                "merged_at": "2026-11-27T10:00:00Z",
+                "updated_at": "2026-11-27T10:00:00Z",
+                "title": "Docs: redact private Notion URLs from plans",
+                "number": 21,
+            }),
+            ("AaronPG095/TokenHUD", {
+                "state": "closed",
+                "merged_at": "2026-11-26T10:00:00Z",
+                "updated_at": "2026-11-26T10:00:00Z",
+                "title": "docs(readme): tweak wording",
+                "number": 20,
+            }),
+            ("AaronPG095/AI-Dev-Workflow", {
+                "state": "closed",
+                "merged_at": "2026-11-30T10:00:00Z",
+                "updated_at": "2026-11-30T10:00:00Z",
+                "title": "Plan - Feature: Ship ADW Launcher",
+                "number": 68,
+            }),
+        ]
+        output = render_activity(
+            ["AaronPG095/TokenHUD", "AaronPG095/AI-Dev-Workflow"],
+            [],
+            prs,
+            now,
+        )
+        self.assertIn("AI-Dev-Workflow: Ship ADW Launcher", output)
+        self.assertNotIn("redact private Notion URLs", output)
+        self.assertNotIn("tweak wording", output)
+
 
 class DashboardTests(unittest.TestCase):
     def test_contribution_days_parses_calendar_through_today(self):

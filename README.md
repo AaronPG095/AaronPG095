@@ -8,33 +8,31 @@ I build web applications, native Windows software, and deterministic tooling for
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
-| **FluentOverlay** | Context-aware Windows shortcut overlay using live UI Automation menu inspection, bundled JSON fallback packs, fuzzy recall, and an integrated MCP server | `C#` · `WinUI 3` · `.NET` | [Product page](https://www.fluent-studio.com/en/fluentoverlay) |
-| **FluentTimer** | Native Windows tray timer with a floating widget, Pomodoro sets, interval reminders, alarms, CSV history, and SHA-256 verified self-updates | `C#` · `WPF` · `.NET 10` | [Repo](https://github.com/AaronPG095/FluentTimer) · [Release](https://github.com/AaronPG095/FluentTimer/releases/latest) |
-| **TokenHUD** | Local-first Windows HUD tracking AI context load, token velocity, spikes, and quota windows from local SQLite and JSONL logs without reading message text | `C#` · `WPF` · `.NET` | [Repo](https://github.com/AaronPG095/TokenHUD) |
+| **FluentOverlay** | Context-aware Windows shortcut overlay using live UI Automation menu inspection, bundled JSON fallback packs, fuzzy recall, and an integrated MCP server | `C#` · `WinUI 3` · `.NET` | [Product page](https://www.fluent-studio.com/en/fluentoverlay) · [Release](https://github.com/AaronPG095/FluentOverlay-Releases/releases/latest) |
 | **Fluent Studio** | Bilingual studio marketing, product, and documentation site with localized `en`/`de` routing and Supabase integration | `Next.js` · `React` · `TypeScript` · `Supabase` | [Website](https://www.fluent-studio.com/en) |
-| **Kollektiv Spinnen** | Bilingual festival platform with an interactive timetable, event filters, admin tools, and contribution-based ticketing | `React` · `TypeScript` · `Supabase` · `PostgreSQL` | [Repo](https://github.com/AaronPG095/kollektiv-spinnen-website) · [Live](https://kollektiv-spinnen-timetable.vercel.app) |
+| **Context-Gatekeeper-MCP** | Local-first MCP server & CLI proxy that compresses verbose tool outputs into SQLite FTS5 and provides AST symbol navigation | `TypeScript` · `SQLite` · `MCP` | [Repo](https://github.com/AaronPG095/Context-Gatekeeper-MCP) · [Release](https://github.com/AaronPG095/Context-Gatekeeper-MCP/releases/latest) |
+| **mcp-audit** | Fast, read-only, zero-dependency MCP security and permission auditor CLI | `TypeScript` · `MCP` · `CLI` | [Repo](https://github.com/AaronPG095/mcp-audit) · [Release](https://github.com/AaronPG095/mcp-audit/releases/latest) |
+| **Local-LLM-Router-Proxy** | Standalone, local-first smart model router and semantic cache proxy | `Go` · `LLM` | [Repo](https://github.com/AaronPG095/Local-LLM-Router-Proxy) |
+| **Durable-Workflow-Engine** | PostgreSQL-backed durable distributed task queue and checkpointed workflow engine | `Go` · `PostgreSQL` | [Repo](https://github.com/AaronPG095/Durable-Workflow-Engine) |
 
 <table>
   <tr>
-    <td valign="top" width="66%">
+    <td valign="top" width="50%">
       <strong>FluentOverlay</strong><br>
       <img src="assets/previews/fluentoverlay.webp" alt="FluentOverlay dark-mode shortcut overlay over Cursor" />
     </td>
-    <td valign="top" width="34%">
-      <strong>TokenHUD</strong><br>
-      <img src="assets/previews/tokenhud.png" alt="TokenHUD compact context load and quota HUD" />
+    <td valign="top" width="50%">
+      <strong>Fluent Studio</strong><br>
+      <img src="assets/previews/fluent-studio.png" alt="Fluent Studio bilingual web platform" />
     </td>
   </tr>
 </table>
 
-## AI tooling & infrastructure
+### Also built
 
-| Project | What it does | Stack | Links |
-|---|---|---|---|
-| **Context-Gatekeeper-MCP** | Local-first MCP server & CLI proxy that compresses verbose tool outputs into SQLite FTS5 and provides AST symbol navigation | `TypeScript` · `SQLite` · `MCP` | [Repo](https://github.com/AaronPG095/Context-Gatekeeper-MCP) |
-| **mcp-audit** | Fast, read-only, zero-dependency MCP security and permission auditor CLI | `TypeScript` · `MCP` · `CLI` | [Repo](https://github.com/AaronPG095/mcp-audit) |
-| **Local-LLM-Router-Proxy** | Standalone, local-first smart model router and semantic cache proxy | `Go` · `LLM` | [Repo](https://github.com/AaronPG095/Local-LLM-Router-Proxy) |
-| **Durable-Workflow-Engine** | PostgreSQL-backed durable distributed task queue and checkpointed workflow engine | `Go` · `PostgreSQL` | [Repo](https://github.com/AaronPG095/Durable-Workflow-Engine) |
+- **FluentTimer** — Native Windows tray timer with a floating widget, Pomodoro sets, alarms, and SHA-256 verified self-updates (`C#` · `WPF` · `.NET 10`) · [Repo](https://github.com/AaronPG095/FluentTimer) · [Release](https://github.com/AaronPG095/FluentTimer/releases/latest)
+- **TokenHUD** — Local-first Windows HUD tracking AI context load, token velocity, and quota windows from local SQLite and JSONL logs (`C#` · `WPF` · `.NET`) · [Repo](https://github.com/AaronPG095/TokenHUD)
+- **Kollektiv Spinnen** — Bilingual festival platform with an interactive timetable, admin tools, and contribution-based ticketing (`React` · `TypeScript` · `Supabase`) · [Repo](https://github.com/AaronPG095/kollektiv-spinnen-website) · [Live](https://kollektiv-spinnen-timetable.vercel.app)
 
 ## Development workflow
 
@@ -43,7 +41,7 @@ I maintain [AI-Dev-Workflow](https://github.com/AaronPG095/AI-Dev-Workflow), a d
 - **Deterministic Core:** zero-token session priming, verifiable acceptance criteria, single-pass review packets, and CI close-out gates.
 - **Modular Agentic Engine:** opt-in step supervisor, role-isolated adversarial `builder ↔ reviewer ↔ fixer` loops, and parallel git worktree waves.
 
-[Explore the workflow](https://github.com/AaronPG095/AI-Dev-Workflow) · [Agentic supervisor & wave closure (PR #24)](https://github.com/AaronPG095/AI-Dev-Workflow/pull/24) · [FluentTimer widget evidence (PR #6)](https://github.com/AaronPG095/FluentTimer/pull/6)
+[Explore the workflow](https://github.com/AaronPG095/AI-Dev-Workflow) · [Vendored ADW launcher (PR #68)](https://github.com/AaronPG095/AI-Dev-Workflow/pull/68) · [Architecture blueprints (PR #45)](https://github.com/AaronPG095/AI-Dev-Workflow/pull/45)
 
 ## Core stack & tooling
 
@@ -55,12 +53,12 @@ I maintain [AI-Dev-Workflow](https://github.com/AaronPG095/AI-Dev-Workflow), a d
 <!-- profile-activity:start -->
 ![Development telemetry: commits, pull requests, releases, streaks, and 12-month contribution chart](assets/github-stats.svg)
 
-**Latest stable release:** [FluentTimer v0.3.0](https://github.com/AaronPG095/FluentTimer/releases/tag/v0.3.0) · 21 Oct 2026
+**Latest stable release:** [Context-Gatekeeper-MCP v0.5.0](https://github.com/AaronPG095/Context-Gatekeeper-MCP/releases/tag/v0.5.0) · 27 Nov 2026
 
 **Recent pull requests:**
-- [AI-Dev-Workflow: Ship ADW Launcher With Vendored Workflow](https://github.com/AaronPG095/AI-Dev-Workflow/pull/68) · 30 Nov 2026
-- [TokenHUD: Docs: redact private Notion URLs from plans](https://github.com/AaronPG095/TokenHUD/pull/21) · 27 Nov 2026
-- [kollektiv-spinnen-website: Restrict admin\_emails RLS & remove hardcoded super-admin email](https://github.com/AaronPG095/kollektiv-spinnen-website/pull/20) · 27 Nov 2026
+- [Local-LLM-Router-Proxy: Token-aware TPM/TPD quota manager and zero-cost metrics \(M11\)](https://github.com/AaronPG095/Local-LLM-Router-Proxy/pull/33) · 01 Dec 2026
+- [AI-Dev-Workflow: Response Style Standard](https://github.com/AaronPG095/AI-Dev-Workflow/pull/69) · 01 Dec 2026
+- [Durable-Workflow-Engine: Roll Out Proactive Planning Offer](https://github.com/AaronPG095/Durable-Workflow-Engine/pull/4) · 01 Dec 2026
 
 <sub>Statistics combine public and private activity visible to the refresh account. Lifetime commit and PR totals use GitHub search; repository and release counts cover owned repositories; monthly bars, streaks, and daily averages use the contribution calendar over the last 365 UTC days.</sub>
 <!-- profile-activity:end -->
