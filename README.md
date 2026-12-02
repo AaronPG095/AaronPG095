@@ -56,7 +56,7 @@ I maintain [AI-Dev-Workflow](https://github.com/AaronPG095/AI-Dev-Workflow), a d
 **Latest stable release:** [Context-Gatekeeper-MCP v0.5.0](https://github.com/AaronPG095/Context-Gatekeeper-MCP/releases/tag/v0.5.0) · 27 Nov 2026
 
 **Recent pull requests:**
-- [Local-LLM-Router-Proxy: Token-aware TPM/TPD quota manager and zero-cost metrics \(M11\)](https://github.com/AaronPG095/Local-LLM-Router-Proxy/pull/33) · 01 Dec 2026
+- [Local-LLM-Router-Proxy: Route non\_sensitive offload\_llm to router/free \(no-plan\)](https://github.com/AaronPG095/Local-LLM-Router-Proxy/pull/35) · 01 Dec 2026
 - [AI-Dev-Workflow: Response Style Standard](https://github.com/AaronPG095/AI-Dev-Workflow/pull/69) · 01 Dec 2026
 - [Durable-Workflow-Engine: Roll Out Proactive Planning Offer](https://github.com/AaronPG095/Durable-Workflow-Engine/pull/4) · 01 Dec 2026
 
