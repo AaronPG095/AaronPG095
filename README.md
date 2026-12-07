@@ -10,7 +10,7 @@ I build web applications, native Windows software, and deterministic tooling for
 |---|---|---|---|
 | **FluentOverlay** | Context-aware Windows shortcut overlay using live UI Automation menu inspection, bundled JSON fallback packs, fuzzy recall, and an integrated MCP server | `C#` · `WinUI 3` · `.NET` | [Product page](https://www.fluent-studio.com/en/fluentoverlay) · [Release](https://github.com/AaronPG095/FluentOverlay-Releases/releases/latest) |
 | **Fluent Studio** | Bilingual studio marketing, product, and documentation site with localized `en`/`de` routing and Supabase integration | `Next.js` · `React` · `TypeScript` · `Supabase` | [Website](https://www.fluent-studio.com/en) |
-| **Context-Gatekeeper-MCP** | Local-first MCP server & CLI proxy that compresses verbose tool outputs into SQLite FTS5 and provides AST symbol navigation | `TypeScript` · `SQLite` · `MCP` | [Repo](https://github.com/AaronPG095/Context-Gatekeeper-MCP) · [Release](https://github.com/AaronPG095/Context-Gatekeeper-MCP/releases/latest) |
+| **ContextPlane** | Local-first MCP server & CLI proxy that compresses verbose tool outputs into SQLite FTS5 and provides AST symbol navigation | `TypeScript` · `SQLite` · `MCP` | [Repo](https://github.com/AaronPG095/ContextPlane) · [Release](https://github.com/AaronPG095/ContextPlane/releases/latest) |
 | **mcp-audit** | Fast, read-only, zero-dependency MCP security and permission auditor CLI | `TypeScript` · `MCP` · `CLI` | [Repo](https://github.com/AaronPG095/mcp-audit) · [Release](https://github.com/AaronPG095/mcp-audit/releases/latest) |
 | **Local-LLM-Router-Proxy** | Standalone, local-first smart model router and semantic cache proxy | `Go` · `LLM` | [Repo](https://github.com/AaronPG095/Local-LLM-Router-Proxy) |
 | **Durable-Workflow-Engine** | PostgreSQL-backed durable distributed task queue and checkpointed workflow engine | `Go` · `PostgreSQL` | [Repo](https://github.com/AaronPG095/Durable-Workflow-Engine) |
@@ -53,11 +53,11 @@ I maintain [AI-Dev-Workflow](https://github.com/AaronPG095/AI-Dev-Workflow), a d
 <!-- profile-activity:start -->
 ![Development telemetry: commits, pull requests, releases, streaks, and 12-month contribution chart](assets/github-stats.svg)
 
-**Latest stable release:** [Context-Gatekeeper-MCP v0.9.0](https://github.com/AaronPG095/Context-Gatekeeper-MCP/releases/tag/v0.9.0) · 06 Dec 2026
+**Latest stable release:** [ContextPlane v0.9.0](https://github.com/AaronPG095/ContextPlane/releases/tag/v0.9.0) · 06 Dec 2026
 
 **Recent pull requests:**
 - [AI-Dev-Workflow: Support adw loop quota codex](https://github.com/AaronPG095/AI-Dev-Workflow/pull/105) · 07 Dec 2026
-- [Context-Gatekeeper-MCP: Budget and paginate artifact evidence across MCP and CLI](https://github.com/AaronPG095/Context-Gatekeeper-MCP/pull/41) · 07 Dec 2026
+- [ContextPlane: Budget and paginate artifact evidence across MCP and CLI](https://github.com/AaronPG095/ContextPlane/pull/41) · 07 Dec 2026
 - [my-minimalist-portfolio: Codex/universal v5 workflow sync](https://github.com/AaronPG095/my-minimalist-portfolio/pull/21) · 06 Dec 2026
 
 <sub>Statistics combine public and private activity visible to the refresh account. Lifetime commit and PR totals use GitHub search; repository and release counts cover owned repositories; monthly bars, streaks, and daily averages use the contribution calendar over the last 365 UTC days.</sub>
