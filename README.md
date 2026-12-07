@@ -53,12 +53,12 @@ I maintain [AI-Dev-Workflow](https://github.com/AaronPG095/AI-Dev-Workflow), a d
 <!-- profile-activity:start -->
 ![Development telemetry: commits, pull requests, releases, streaks, and 12-month contribution chart](assets/github-stats.svg)
 
-**Latest stable release:** [Context-Gatekeeper-MCP v0.5.0](https://github.com/AaronPG095/Context-Gatekeeper-MCP/releases/tag/v0.5.0) · 27 Nov 2026
+**Latest stable release:** [Context-Gatekeeper-MCP v0.9.0](https://github.com/AaronPG095/Context-Gatekeeper-MCP/releases/tag/v0.9.0) · 06 Dec 2026
 
 **Recent pull requests:**
-- [Local-LLM-Router-Proxy: Route non\_sensitive offload\_llm to router/free \(no-plan\)](https://github.com/AaronPG095/Local-LLM-Router-Proxy/pull/35) · 01 Dec 2026
-- [AI-Dev-Workflow: Response Style Standard](https://github.com/AaronPG095/AI-Dev-Workflow/pull/69) · 01 Dec 2026
-- [Durable-Workflow-Engine: Roll Out Proactive Planning Offer](https://github.com/AaronPG095/Durable-Workflow-Engine/pull/4) · 01 Dec 2026
+- [AI-Dev-Workflow: Support adw loop quota codex](https://github.com/AaronPG095/AI-Dev-Workflow/pull/105) · 07 Dec 2026
+- [Context-Gatekeeper-MCP: Budget and paginate artifact evidence across MCP and CLI](https://github.com/AaronPG095/Context-Gatekeeper-MCP/pull/41) · 07 Dec 2026
+- [my-minimalist-portfolio: Codex/universal v5 workflow sync](https://github.com/AaronPG095/my-minimalist-portfolio/pull/21) · 06 Dec 2026
 
 <sub>Statistics combine public and private activity visible to the refresh account. Lifetime commit and PR totals use GitHub search; repository and release counts cover owned repositories; monthly bars, streaks, and daily averages use the contribution calendar over the last 365 UTC days.</sub>
 <!-- profile-activity:end -->
