@@ -160,18 +160,18 @@ class ProfileActivityTests(unittest.TestCase):
                 "published_at": "2026-10-21T10:00:00Z",
                 "prerelease": False,
             }),
-            ("AaronPG095/Context-Gatekeeper-MCP", {
+            ("AaronPG095/ContextPlane", {
                 "tag_name": "v0.5.0",
                 "published_at": "2026-11-27T10:00:00Z",
                 "prerelease": False,
             }),
         ]
         output = render_activity(
-            ["AaronPG095/FluentTimer", "AaronPG095/Context-Gatekeeper-MCP"],
+            ["AaronPG095/FluentTimer", "AaronPG095/ContextPlane"],
             releases,
             [],
         )
-        self.assertIn("Context-Gatekeeper-MCP v0.5.0", output)
+        self.assertIn("ContextPlane v0.5.0", output)
         self.assertNotIn("FluentTimer v0.3.0", output)
 
         overlay_only = render_activity(

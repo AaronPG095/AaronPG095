@@ -18,7 +18,7 @@ START = "<!-- profile-activity:start -->"
 END = "<!-- profile-activity:end -->"
 FEATURED = {
     "AaronPG095/AI-Dev-Workflow",
-    "AaronPG095/Context-Gatekeeper-MCP",
+    "AaronPG095/ContextPlane",
     "AaronPG095/Durable-Workflow-Engine",
     "AaronPG095/FluentTimer",
     "AaronPG095/Local-LLM-Router-Proxy",
