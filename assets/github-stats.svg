@@ -5,14 +5,14 @@
 <g font-family="Segoe UI, Arial, sans-serif">
 <path d="M28 24H76" stroke="#5cc8c5" stroke-width="3"/>
 <text x="28" y="48" font-size="20" font-weight="650" fill="#ecf3f5">Development telemetry</text>
-<text x="832" y="48" font-size="13" fill="#91aaaf" text-anchor="end">Updated 07 Dec 2026 (UTC)</text>
+<text x="832" y="48" font-size="13" fill="#91aaaf" text-anchor="end">Updated 14 Dec 2026 (UTC)</text>
 <rect x="28" y="68" width="192" height="70" rx="8" fill="#152432" stroke="#243848"/>
 <text x="44" y="88" font-size="11" font-weight="600" letter-spacing="0.9" fill="#91aaaf">COMMITS</text>
-<text x="44" y="113" font-size="21" font-weight="650" fill="#ecf3f5">3,054</text>
-<text x="44" y="130" font-size="11.5" fill="#91aaaf">9.2/day · 365d avg</text>
+<text x="44" y="113" font-size="21" font-weight="650" fill="#ecf3f5">3,203</text>
+<text x="44" y="130" font-size="11.5" fill="#91aaaf">10.0/day · 365d avg</text>
 <rect x="232" y="68" width="192" height="70" rx="8" fill="#152432" stroke="#243848"/>
 <text x="248" y="88" font-size="11" font-weight="600" letter-spacing="0.9" fill="#91aaaf">PULL REQUESTS</text>
-<text x="248" y="113" font-size="21" font-weight="650" fill="#ecf3f5">454</text>
+<text x="248" y="113" font-size="21" font-weight="650" fill="#ecf3f5">606</text>
 <text x="248" y="130" font-size="11.5" fill="#91aaaf">44 owned repos</text>
 <rect x="436" y="68" width="192" height="70" rx="8" fill="#152432" stroke="#243848"/>
 <text x="452" y="88" font-size="11" font-weight="600" letter-spacing="0.9" fill="#91aaaf">RELEASES</text>
@@ -20,10 +20,10 @@
 <text x="452" y="130" font-size="11.5" fill="#91aaaf">Public &amp; private</text>
 <rect x="640" y="68" width="192" height="70" rx="8" fill="#152432" stroke="#243848"/>
 <text x="656" y="88" font-size="11" font-weight="600" letter-spacing="0.9" fill="#91aaaf">STREAK</text>
-<text x="656" y="113" font-size="21" font-weight="650" fill="#ecf3f5">15d current</text>
-<text x="656" y="130" font-size="11.5" fill="#91aaaf">21d best · 199d active</text>
+<text x="656" y="113" font-size="21" font-weight="650" fill="#ecf3f5">3d current</text>
+<text x="656" y="130" font-size="11.5" fill="#91aaaf">21d best · 200d active</text>
 <text x="28" y="170" font-size="14" font-weight="600" fill="#b8cbd0">Monthly contributions · Jan 2026 – Dec 2026</text>
-<text x="832" y="170" font-size="12" fill="#91aaaf" text-anchor="end">12m total: 3,345 · 365d peak: 121/day</text>
+<text x="832" y="170" font-size="12" fill="#91aaaf" text-anchor="end">12m total: 3,647 · 365d peak: 134/day</text>
 <g font-size="11.5" fill="#91aaaf">
 <path d="M64 312H832" stroke="#213342"/><text x="56" y="316" text-anchor="end">0</text>
 <path d="M64 284H832" stroke="#213342"/><text x="56" y="288" text-anchor="end">200</text>
@@ -63,8 +63,8 @@
 <rect x="717.44" y="221.00" width="37.12" height="91.00" rx="4" fill="#5cc8c5"><title>Nov 2026: 650 contributions (28 active days)</title></rect>
 <text x="736.00" y="215.00" text-anchor="middle" font-size="11.5" font-weight="600" fill="#ecf3f5">650</text>
 <text x="736.00" y="334" text-anchor="middle">Nov '26</text>
-<rect x="781.44" y="273.36" width="37.12" height="38.64" rx="4" fill="#5cc8c5"><title>Dec 2026: 276 contributions (7 active days)</title></rect>
-<text x="800.00" y="267.36" text-anchor="middle" font-size="11.5" font-weight="600" fill="#ecf3f5">276</text>
+<rect x="781.44" y="231.08" width="37.12" height="80.92" rx="4" fill="#5cc8c5"><title>Dec 2026: 578 contributions (12 active days)</title></rect>
+<text x="800.00" y="225.08" text-anchor="middle" font-size="11.5" font-weight="600" fill="#ecf3f5">578</text>
 <text x="800.00" y="334" text-anchor="middle">Dec '26</text>
 </g>
 </g>
