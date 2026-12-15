@@ -56,8 +56,8 @@ I maintain [AI-Dev-Workflow](https://github.com/AaronPG095/AI-Dev-Workflow), a d
 **Latest stable release:** [ContextPlane v0.9.0](https://github.com/AaronPG095/ContextPlane/releases/tag/v0.9.0) · 06 Dec 2026
 
 **Recent pull requests:**
-- [Local-LLM-Router-Proxy: Automated ADW Ceremony Offload](https://github.com/AaronPG095/Local-LLM-Router-Proxy/pull/85) · 14 Dec 2026
-- [ContextPlane: Era 7 Phase 9 — Task-Aware Assembly](https://github.com/AaronPG095/ContextPlane/pull/100) · 14 Dec 2026
+- [Local-LLM-Router-Proxy: Real-Workload Savings Verification](https://github.com/AaronPG095/Local-LLM-Router-Proxy/pull/92) · 14 Dec 2026
+- [ContextPlane: Era 7 Phase 10 — Unified Context Engine](https://github.com/AaronPG095/ContextPlane/pull/101) · 14 Dec 2026
 - [AI-Dev-Workflow: Feat/milestone 4 4 to 4 6](https://github.com/AaronPG095/AI-Dev-Workflow/pull/151) · 14 Dec 2026
 
 <sub>Statistics combine public and private activity visible to the refresh account. Lifetime commit and PR totals use GitHub search; repository and release counts cover owned repositories; monthly bars, streaks, and daily averages use the contribution calendar over the last 365 UTC days.</sub>
